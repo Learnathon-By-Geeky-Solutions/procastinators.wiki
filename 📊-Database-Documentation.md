@@ -131,18 +131,10 @@ The Finance Tracker system uses a relational database to manage user accounts, w
 - **Loan - Installment**
   - A loan can have multiple installments.
   - Each installment belongs to one loan.
-  - **One-to-Many** relationship.
+  - **One-to-Many** relationship. 
 
 ---
 
-## 4️⃣ Normalization and Design Decisions
-
-- The schema follows **3rd Normal Form (3NF)** to eliminate redundancy.
-- All relationships are implemented with **foreign key constraints** to maintain data integrity.
-- Support for **custom categories**, **multi-wallets**, and **peer-to-peer lending** is provided through flexible entity design.
-
----
-
-## 5️⃣ ERD Diagram
+## 4️⃣ ERD Diagram
 
 The Entity-Relationship (ER) diagram above visually represents the database schema and relationships between tables.
