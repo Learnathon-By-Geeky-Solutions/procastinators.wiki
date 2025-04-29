@@ -1,12 +1,10 @@
-# 📊 Database Documentation
-
-This document outlines the database schema for the **Finance Tracker** project, detailing the tables, their columns, relationships, and important design considerations.
+This document outlines the database schema for the **Finance Tracker** project, detailing the tables, their columns, relationships and important design considerations.
 
 ---
 
 ## 1️⃣ Database Overview
 
-The Finance Tracker system uses a relational database to manage user accounts, wallets, transactions, and loans. The core entities of the schema include:
+The Finance Tracker system uses a relational database to manage user accounts, wallets, transactions and loans. The core entities of the schema include:
 
 **Key Entities**:
 - **User**: Stores user profile data and authentication details.
