@@ -143,6 +143,42 @@ This system is designed to help users manage personal transactions and track loa
 - Reusability and modularity are promoted through a clean separation of concerns across layers.
 
 ---
+## 📌 Basic System Diagram
+
+``` text
+┌───────────────────────────────────────────────────────────────────────────────┐
+│                        PERSONAL FINANCE MANAGER SYSTEM                        │
+├───────────────────────────────┬───────────────────────────────┬───────────────┤
+│          Client Layer         │         Server Layer          │  Data Layer   │
+│        (Next.js Frontend)     │      (ASP.NET Core API)       │ (SQL Server)  │
+├───────────────────────────────┼───────────────────────────────┼───────────────┤
+│                               │                               │               │
+│ ┌─────────────────────────┐   │ ┌─────────────────────────┐   │  ┌─────────┐  │
+│ │      User Interface     │   │ │      API Endpoints      │   │  │  Users  │  │
+│ │                         │   │ │                         │   │  │         │  │
+│ │ - Dashboard             │   │ │ - /api/auth             │────▶|         │  │
+│ │ - Wallet Management     │◀─── │ - /api/wallets          │  │  └─────────┘  │
+│ │ - Transaction Forms     │   │ │ - /api/transactions     │───┼──▶ Wallets│  │
+│ │ - Loan Tracking         │   │ │ - /api/loans            │   │  └─────────┘  │
+│ └─────────────────────────┘   │ └─────────────────────────┘   │  ┌─────────┐  │
+│                               │                               │  │Transactions│
+│ ┌─────────────────────────┐   │ ┌─────────────────────────┐   │  └─────────┘  │
+│ │   React Components:     │   │ │    Business Logic:      │   │  ┌─────────┐  │
+│ │                         │   │ │                         │   │  │Category │  │
+│ │ - TransactionList       │   │ │ - Transaction Service   │───┼──▶         │ │
+│ │ - LoanStatusCard        │   │ │ - Loan Management       │   │  └─────────┘  │
+│ │ - CategorySelector      │   │ │ - Balance Calculator    │   │  ┌─────────┐  │
+│ └─────────────────────────┘   │ └─────────────────────────┘   │  │  Loans  │  │
+│                               │                               │  └─────────┘  │
+│                               │ ┌─────────────────────────┐   │  ┌─────────┐  │
+│                               │ │      Middleware:        │   │  │Install- │  │
+│                               │ │                         │   │  │ ments   │  │
+│                               │ │ - Authentication        │────▶           │  │
+│                               │ │ - Request Validation    │   │  └─────────┘  │
+│                               │ └─────────────────────────┘   │               │
+└───────────────────────────────┴───────────────────────────────┴───────────────┘
+
+```
 
 ✅ This architecture ensures **scalability**, **extensibility**, and **user-level customization** of financial data.
 
