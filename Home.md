@@ -35,10 +35,10 @@
 ## 📚 Wiki Navigation
 
 - 📘 [System Design](https://github.com/Learnathon-By-Geeky-Solutions/procastinators/wiki/%F0%9F%8F%97-System-Architecture)
-- 🧱 [Database ERD](./ERD-Diagram)
-- 🔐 [License](./License)
-- 🧪 [Features & Modules](./Features-and-Modules)
-- 🛠️ [Setup Guide](./Setup-Guide)
+- 🧱 [Database Documentation](https://github.com/Learnathon-By-Geeky-Solutions/procastinators/wiki/%F0%9F%93%8A-Database-Documentation)
+- 🔐 [License](https://github.com/Learnathon-By-Geeky-Solutions/procastinators/wiki/%F0%9F%93%9C-Licensing-Guidelines)
+- 🧪 [Project Description](https://github.com/Learnathon-By-Geeky-Solutions/procastinators/wiki/%F0%9F%93%8C-Project-Description)
+- 🛠️ [Setup Guide](https://github.com/Learnathon-By-Geeky-Solutions/procastinators/wiki/%F0%9F%9B%A0%EF%B8%8F-Installation-Guidelines)
 
 > Want to contribute? Check out our [contribution guide](./Contribution).
 
