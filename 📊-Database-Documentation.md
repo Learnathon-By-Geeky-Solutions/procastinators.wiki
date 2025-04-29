@@ -140,3 +140,9 @@ The Finance Tracker system uses a relational database to manage user accounts, w
 - The schema follows **3rd Normal Form (3NF)** to eliminate redundancy.
 - All relationships are implemented with **foreign key constraints** to maintain data integrity.
 - Support for **custom categories**, **multi-wallets**, and **peer-to-peer lending** is provided through flexible entity design.
+
+---
+
+## 5️⃣ ERD Diagram
+
+The Entity-Relationship (ER) diagram above visually represents the database schema and relationships between tables.
