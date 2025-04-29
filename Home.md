@@ -34,7 +34,7 @@
 
 ## 📚 Wiki Navigation
 
-- 📘 [System Design](./System-Design)
+- 📘 [System Design](https://github.com/Learnathon-By-Geeky-Solutions/procastinators/wiki/%F0%9F%8F%97-System-Architecture)
 - 🧱 [Database ERD](./ERD-Diagram)
 - 🔐 [License](./License)
 - 🧪 [Features & Modules](./Features-and-Modules)
