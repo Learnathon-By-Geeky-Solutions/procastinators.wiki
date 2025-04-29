@@ -26,7 +26,7 @@
 | Role         | Name                        | GitHub Username   |
 |--------------|-----------------------------|-------------------|
 | 🧠 Team Leader | Md. Sakib Hossain           | [@sakibhossain323](https://github.com/sakibhossain323) |
-| 💻 Member     | Shat-El Shahriar Khan       | [@Ashik150](https://github.com/Ashik150) |
+| 💻 Member     | Shat-El-Shahriar Khan       | [@Ashik150](https://github.com/Ashik150) |
 | 🧑‍💼 Member    | Md. Redwan Bhuiyan Rafio     | [@rafio1020](https://github.com/rafio1020) |
 | 🧑‍🏫 Mentor    | Mahbubur Rahman             | [@mahbub23](https://github.com/mahbub23) |
 
