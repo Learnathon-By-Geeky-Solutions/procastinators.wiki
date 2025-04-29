@@ -1,4 +1,4 @@
-This document outlines the database schema for the **Finance Tracker** project, detailing the tables, their columns, relationships and important design considerations.
+This document outlines the database schema for the **Finance Tracker** project, detailing the tables, their columns, relationships and important design consideration.
 
 ---
 
