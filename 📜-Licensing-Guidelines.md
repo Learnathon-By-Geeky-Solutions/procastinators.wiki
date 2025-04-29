@@ -6,7 +6,7 @@ This project, **Procastinators**, is licensed under the **MIT License**.
 
 ## 🔍 Overview
 
-The MIT License is a short and permissive open-source license. It lets you use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the software with only a few conditions.
+The MIT License is a short and permissive open-source license. It lets you use, copy, modify, merge, publish, distribute, sublicense and/or sell copies of the software with only a few conditions.
 
 ---
 
