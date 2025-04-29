@@ -3,8 +3,8 @@
 ***
 <div align="center">
 <h1>Finance Tracker</h1>
-<img src="docs/images/Finance Tracker.jpg" alt="Finance Tracker Logo" width="200">
 </div>
+![image](https://github.com/Learnathon-By-Geeky-Solutions/procastinators/blob/main/docs/images/Finance%20Tracker.jpg)
 Finance Tracker is a comprehensive financial management application designed to help users track personal finances and manage collaborative financial activities. It's objectives are:
 
 * Provide an organized way to track income and expenses.
