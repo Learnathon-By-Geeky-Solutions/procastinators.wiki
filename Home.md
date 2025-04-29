@@ -40,7 +40,7 @@
 - 🧪 [Project Description](https://github.com/Learnathon-By-Geeky-Solutions/procastinators/wiki/%F0%9F%93%8C-Project-Description)
 - 🛠️ [Setup Guide](https://github.com/Learnathon-By-Geeky-Solutions/procastinators/wiki/%F0%9F%9B%A0%EF%B8%8F-Installation-Guidelines)
 
-> Want to contribute? Check out our [contribution guide](./Contribution).
+> Want to contribute? Check out our [contribution guide](https://github.com/Learnathon-By-Geeky-Solutions/procastinators/wiki/%F0%9F%9B%A0-Development-Guidelines).
 
 ---
 
