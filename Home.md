@@ -1,48 +1,53 @@
-# Welcome to the Procastinators wiki!
+# 💰 Welcome to the **Procastinators** Wiki!
 
-***
-<div align="center">
-<h1>Finance Tracker</h1>
-</div>
-![image](https://github.com/Learnathon-By-Geeky-Solutions/procastinators/blob/main/docs/images/Finance%20Tracker.jpg)
-Finance Tracker is a comprehensive financial management application designed to help users track personal finances and manage collaborative financial activities. It's objectives are:
+![Finance Tracker Banner](https://github.com/Learnathon-By-Geeky-Solutions/procastinators/blob/main/docs/images/Finance%20Tracker.jpg)
 
-* Provide an organized way to track income and expenses.
-* Offer visibility into financial habits through analytics.
-* Enable collaborative financial activities (e.g. tracking loans and group expenses).
+---
 
-***
+## 🔎 About the Project
 
-# Team
-<div align="center">
-<table>
-  <tr>
-    <th colspan="3" align="center">ProCastinators</th>
-  </tr>
-  <tr>
-    <th>Role</th>
-    <th>Name</th>
-    <th>GitHub</th>
-  </tr>
-  <tr>
-    <td>Team Leader</td>
-    <td>Md. Sakib Hossain</td>
-    <td><a href="https://github.com/sakibhossain323">sakibhossain323</a></td>
-  </tr>
-  <tr>
-    <td>Member</td>
-    <td>Shat-El Shahriar Khan</td>
-    <td><a href="https://github.com/Ashik150">Ashik150</a></td>
-  </tr>
-  <tr>
-    <td>Member</td>
-    <td>Md. Redwan Bhuiyan Rafio</td>
-    <td><a href="https://github.com/rafio1020">rafio1020</a></td>
-  </tr>
-  <tr>
-    <td>Mentor</td>
-    <td>Mahbubur Rahman</td>
-    <td><a href="https://github.com/mahbub23">mahbub23</a></td>
-  </tr>
-</table>
-</div>
+**Finance Tracker** is a powerful and intuitive personal finance management application developed by **Team Procastinators**. Our goal is to help individuals and groups gain better control of their financial lives—anytime, anywhere.
+
+> 🚀 Designed to simplify budgeting, spending analysis, and loan tracking, all within a clean, collaborative digital environment.
+
+---
+
+## 🎯 Objectives
+
+- 📊 **Track Income & Expenses** in a structured, user-friendly way.
+- 📈 **Visualize Spending Patterns** and identify savings opportunities through insightful analytics.
+- 🤝 **Collaborate Financially** with others—track loans, group expenses, and shared wallets.
+- 🔐 **Stay Secure** with encrypted data and user privacy by design.
+
+---
+
+## 👥 Meet the Team
+
+| Role         | Name                        | GitHub Username   |
+|--------------|-----------------------------|-------------------|
+| 🧠 Team Leader | Md. Sakib Hossain           | [@sakibhossain323](https://github.com/sakibhossain323) |
+| 💻 Member     | Shat-El Shahriar Khan       | [@Ashik150](https://github.com/Ashik150) |
+| 🧑‍💼 Member    | Md. Redwan Bhuiyan Rafio     | [@rafio1020](https://github.com/rafio1020) |
+| 🧑‍🏫 Mentor    | Mahbubur Rahman             | [@mahbub23](https://github.com/mahbub23) |
+
+---
+
+## 📚 Wiki Navigation
+
+- 📘 [System Design](./System-Design)
+- 🧱 [Database ERD](./ERD-Diagram)
+- 🔐 [License](./License)
+- 🧪 [Features & Modules](./Features-and-Modules)
+- 🛠️ [Setup Guide](./Setup-Guide)
+
+> Want to contribute? Check out our [contribution guide](./Contribution).
+
+---
+
+## 📣 Stay Tuned!
+
+We’re constantly evolving—bringing you new features, better performance and smarter finance tools. Watch ⭐ the repo and join our mission to make **finance tracking effortless and collaborative**.
+
+> _"Track smart. Spend wise. Grow together."_
+
+---
