@@ -1,4 +1,4 @@
 # Welcome to the procastinators wiki!
 
 ***
-# Finance Tracker
+#                                                 Finance Tracker
