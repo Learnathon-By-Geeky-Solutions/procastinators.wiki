@@ -124,12 +124,12 @@ This system is designed to help users manage personal transactions and track loa
 - User Interface (Next.js Frontend)
 - Communicates with API for user actions: login, manage wallets, record transactions, track loans.
 
-### 2. **Business Logic Layer (API - ASP.NET Core)**
+### 2. **Application Layer (API - ASP.NET Core)**
 - Manages user authentication and session.
 - Validates and processes transactions, loans, installments.
 - Maps front-end data to relational entities.
 
-### 3. **Data Access Layer**
+### 3. **Domain and Infrastructure Layer**
 - EF Core handles communication between API and SQL Server.
 - Entity relationships map directly to normalized relational tables.
 
