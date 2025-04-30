@@ -14,7 +14,7 @@ Gain deep insights into your financial habits with **visual breakdowns and trend
 
 ### 🏦 Loan Management  
 Track and manage **loans seamlessly within the app**. You can:
-- **Send loan requests** to other users or entities.
+- **Send loan requests** to other users.
 - **Accept or reject incoming loan requests** with full transparency.
 - **Claim or repay loans** with installments.
 - Maintain a **clear ledger of active, pending and closed loans** to prevent financial miscommunication.
