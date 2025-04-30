@@ -27,6 +27,12 @@ Handling fund transfers between wallets while maintaining transactional integrit
 **Resolution:**  
 We implemented **transaction-safe operations** using the Unit of Work pattern and EF Core's transaction scopes to ensure atomic fund transfers.
 
+**Additional Challenge:**  
+Initially, we implemented **multi-currency support**, but this introduced added complexity in the codebase and created **transaction conflicts**, especially during fund transfers and analytics calculations.
+
+**Resolution:**  
+To reduce this complexity and prevent inconsistencies, we **standardized all transactions to a single currency (BDT)** across the platform, simplifying wallet operations and improving reliability.
+
 ---
 
 ## 🔍 4. Borrowing/Lending Loan Transactions & Wallet Integration
@@ -53,6 +59,12 @@ Keeping the frontend state in sync with the backend during complex operations li
 
 **Resolution:**  
 Implemented a **centralized state management** solution on the frontend (Redux/Context API) and followed RESTful principles consistently to ensure data integrity.
+
+**Additional Challenge:**  
+While setting the current **UTC time** during data entry, we encountered an issue where the retrieved timestamps appeared current time than expected stored time. This occurred due to a **mismatch between UTC storage and local display without proper conversion**.
+
+**Resolution:**  
+Fixed this issue by using a **conversion utility/class** to handle correct timezone adjustments.
 
 ---
 
