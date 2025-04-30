@@ -1,43 +1,56 @@
-# Key Features
-* Wallet Management : 
-Maintain multiple wallets, track balances, and transfer funds among them.
-* Category Management :
-Add, edit or delete categories to track and classify your income and expenses
-* Income & Expense Tracking : 
-Add, edit or delete transactions (amount, additional note, date/time), link them to with relevant categories and wallets
-* Analytics & Reports :
-View category-wise breakdowns and trend charts to understand your income and spending over time.
+## 🚀 Key Features
 
+- **💼 Wallet Management**  
+  Create and manage multiple wallets, monitor balances in real-time, and transfer funds between wallets with ease.
 
-# Architectural Overview
-* Deployment Model: Monolith Architecture
-* Code Organiztion: Clean Architecture
-* Design Patterns: Mediator, CQRS, Repository
+- **📂 Category Management**  
+  Define and organize your own categories to effectively classify and track income and expenses.
 
-# Repository Structure
+- **💸 Income & Expense Tracking**  
+  Add, update, or remove transactions with support for notes and timestamps. Associate each transaction with a relevant category and wallet.
 
-```text
+- **📊 Analytics & Reports**  
+  Visualize your financial activity with category-wise breakdowns and trend charts to better understand spending and income patterns.
+
+---
+
+## 🏗️ Architectural Overview
+
+- **Deployment Model**: Monolithic Architecture  
+- **Code Organization**: Clean Architecture Principles  
+- **Design Patterns Used**:
+  - Mediator
+  - CQRS (Command Query Responsibility Segregation)
+  - Repository Pattern
+
+---
+
+## 📁 Repository Structure
+
+```
 FinanceTracker.sln
-backend/
-├── src
-│   ├── FinanceTracker.Api/
-│   │   └── Controllers/
-│   ├── FinanceTracker.Application/
-│   │   └── [any-entity]/
-│   │       ├── Commands/
-│   │       ├── Queries/
-│   │       └── Dtos/
-│   ├── FinanceTracker.Domain/
-│   │   ├── Constants/
-│   │   ├── Entities/
-│   │   └── Exceptions/
-│   └── FinanceTracker.Infrastructure/
-│       ├── Persistence/
-│       ├── Migrations/
-│       └── Repositories/
-└── tests/
-    ├── FinanceTracker.Api.Tests/
-    └── FinanceTracker.Application.Tests/
-frontend/
-└── finance-tracker/
+├── backend/
+│   ├── src/
+│   │   ├── FinanceTracker.Api/
+│   │   │   └── Controllers/                 # API endpoints
+│   │   ├── FinanceTracker.Application/
+│   │   │   └── [EntityName]/
+│   │   │       ├── Commands/               # Create/Update/Delete operations
+│   │   │       ├── Queries/                # Read operations
+│   │   │       └── Dtos/                   # Data Transfer Objects
+│   │   ├── FinanceTracker.Domain/
+│   │   │   ├── Constants/                  # Static values and keys
+│   │   │   ├── Entities/                   # Core domain models
+│   │   │   └── Exceptions/                 # Custom domain exceptions
+│   │   └── FinanceTracker.Infrastructure/
+│   │       ├── Persistence/                # Database context and configuration
+│   │       ├── Migrations/                 # EF Core migrations
+│   │       └── Repositories/               # Data access logic
+│
+├── tests/
+│   ├── FinanceTracker.Api.Tests/           # Unit & integration tests for API
+│   └── FinanceTracker.Application.Tests/   # Unit tests for application logic
+│
+└── frontend/
+    └── finance-tracker/                    # Frontend project (e.g., React/Vite)
 ```
