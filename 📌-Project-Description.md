@@ -25,6 +25,14 @@
 
 ---
 
+## 📁 Application Architecture
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/7ee546e8-9ef7-4438-8e87-f933cb67dfa0" alt="Centered Image"/>
+</div>
+
+---
+
 ## 📁 Repository Structure
 
 ```
