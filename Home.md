@@ -5,7 +5,7 @@
 ## 🔎 About the Project
 
 <div align="center"> 
-<img src="https://github.com/user-attachments/assets/100f4a70-d6e2-4caa-872d-133035253f1c" alt="Finance Tracker" width="80%" />
+<img src="https://github.com/user-attachments/assets/65ffc0b7-9dde-402e-ba89-0a8fb26e0569" alt="Finance Tracker" width="80%" />
 </div>
 Finance Tracker is a powerful, intuitive and user-friendly personal finance management application developed by Team Procastinators. It is designed to help individuals gain complete control over their financial lives by offering a structured, secure and efficient way to manage everyday income and expenses.
 
