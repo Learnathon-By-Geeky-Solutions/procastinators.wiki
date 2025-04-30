@@ -1,12 +1,15 @@
 # 💰 Welcome to the **Procastinators** Wiki!
 
-![Finance Tracker Banner](https://github.com/Learnathon-By-Geeky-Solutions/procastinators/blob/main/docs/images/Finance%20Tracker.jpg)
-
 ---
 
 ## 🔎 About the Project
 
-**Finance Tracker** is a powerful and intuitive personal finance management application developed by **Team Procastinators**. Our goal is to help individuals and groups gain better control of their financial lives—anytime, anywhere.
+<div align="center"> 
+<img src="https://github.com/user-attachments/assets/100f4a70-d6e2-4caa-872d-133035253f1c" alt="Finance Tracker" width="80%" />
+</div>
+Finance Tracker is a powerful, intuitive and user-friendly personal finance management application developed by Team Procastinators. It is designed to help individuals gain complete control over their financial lives by offering a structured, secure and efficient way to manage everyday income and expenses.
+
+With features like real-time expense tracking, category-wise breakdowns and insightful analytics, users can monitor their spending habits, set achievable financial goals and make informed decisions about their money. Whether you're budgeting for the month, planning savings or analyzing your spending patterns—Finance Tracker simplifies the process and brings clarity to your finances, anytime and anywhere.
 
 > 🚀 Designed to simplify budgeting, spending analysis, and loan tracking, all within a clean, collaborative digital environment.
 
