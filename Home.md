@@ -19,7 +19,7 @@ With features like real-time expense tracking, category-wise breakdowns and insi
 
 - 📊 **Track Income & Expenses** in a structured, user-friendly way.
 - 📈 **Visualize Spending Patterns** and identify savings opportunities through insightful analytics.
-- 🤝 **Collaborate Financially** with others—track loans, group expenses, and shared wallets.
+- 🤝 **Collaborate Financially** with others—track loans and shared wallets.
 - 🔐 **Stay Secure** with encrypted data and user privacy by design.
 
 ---
