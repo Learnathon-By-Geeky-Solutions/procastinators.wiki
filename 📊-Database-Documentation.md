@@ -137,4 +137,11 @@ The Finance Tracker system uses a relational database to manage user accounts, w
 
 ## 4️⃣ ERD Diagram
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/09ac0b91-8601-4b71-a4cd-d20e821d2a13" alt="ERD Diagram 1" width="600px" />
+  <br><br>
+  <img src="https://github.com/user-attachments/assets/d224482d-95d3-406a-ad76-4dd91477f6b1" alt="ERD Diagram 2" width="600px" />
+</p>
+
+
 The Entity-Relationship (ER) diagram above visually represents the database schema and relationships between tables.
